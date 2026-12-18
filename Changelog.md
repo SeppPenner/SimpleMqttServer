@@ -1,5 +1,6 @@
 # Change history
 
+* **Version 1.0.12.0 (2026-12-18)** : Updated the NuGet packages and moved to Net 11.0.
 * **Version 1.0.11.0 (2026-12-18)** : Updated the NuGet packages and moved to Net 11.0.
 * **Version 1.0.10.0 (2026-08-18)** : Added an optional TLS endpoint, the configured certificate enables it, PKCS#12 and PEM are both supported.
 * **Version 1.0.9.0 (2026-08-17)** : Updated NuGet packages, moved to Net 10.0, fixed the duplicate client identifier check and the service shutdown, removed the unused Newtonsoft.Json reference.
