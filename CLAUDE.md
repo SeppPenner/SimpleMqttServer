@@ -63,7 +63,7 @@ duplicate client identifier check, the release of the identifier on disconnect, 
 after `StopAsync` and both certificate formats were verified. Do not claim any of that from reading
 the code.
 
-- Single target framework `net10.0`, no multi-targeting, no `RuntimeIdentifiers` in the project file.
+- Single target framework `net11.0`, no multi-targeting, no `RuntimeIdentifiers` in the project file.
   The runtime identifier is passed on the command line by the build scripts (`linux-x64`,
   `linux-arm`, `win-x64`).
 - All build properties live directly in `src/SimpleMqttServer/SimpleMqttServer.csproj`. There is
